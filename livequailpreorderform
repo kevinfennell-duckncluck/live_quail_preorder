@@ -67,7 +67,7 @@
 <body>
 <div class="container">
 
-    <img src="https://copilot.microsoft.com/th/id/BCO.688f4d95-f40c-4f76-8b5c-c5594161732c.png" alt="Live quail in green field" class="quail-image" />
+    <img src="https://copilot.microsoft.com/th/id/BCO.1a5ade95-3013-42b1-81c3-fdbecce1b125.png" alt="Live quail in green field" class="quail-image" />
 
     <h2>Duck N' Cluck – Fennell Farm</h2>
     <h3>Live Quail Pre‑Order Interest Form</h3>
@@ -95,11 +95,7 @@
         <select id="quailType" name="Quail Type" required>
             <option value="">Select an option</option>
             <option value="Coturnix – Adult">Coturnix – Adult</option>
-            <option value="Coturnix – Juvenile">Coturnix – Juvenile</option>
             <option value="Coturnix – Chicks">Coturnix – Chicks</option>
-            <option value="Bobwhite – Adult">Bobwhite – Adult</option>
-            <option value="Bobwhite – Juvenile">Bobwhite – Juvenile</option>
-            <option value="Bobwhite – Chicks">Bobwhite – Chicks</option>
         </select>
 
         <label for="quantity">Quantity Interested In *</label>
