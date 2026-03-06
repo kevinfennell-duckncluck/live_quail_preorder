@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Live Quail Pre‑Order Interest Form – Duck N' Cluck</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #fafafa;
+        padding: 20px;
+        color: #333;
+    }
+    .container {
+        max-width: 650px;
+        margin: auto;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        border: 1px solid #ddd;
+    }
+    h2, h3 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    label {
+        font-weight: bold;
+        margin-top: 15px;
+        display: block;
+    }
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+    button {
+        margin-top: 20px;
+        width: 100%;
+        padding: 14px;
+        background: #4a7c59;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #3d684b;
+    }
+    .footer {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 14px;
+        color: #555;
+    }
+    .quail-image {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 20px;
+    }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <img src="https://copilot.microsoft.com/th/id/BCO.688f4d95-f40c-4f76-8b5c-c5594161732c.png" alt="Live quail in green field" class="quail-image" />
+
+    <h2>Duck N' Cluck – Fennell Farm</h2>
+    <h3>Live Quail Pre‑Order Interest Form</h3>
+
+    <p style="text-align:center;">
+        Thank you for your interest in purchasing live quail.  
+        Please complete the form below and a Duck N’ Cluck team member will contact you within 24 hours.
+    </p>
+
+    <form action="https://formspree.io/f/myknyjor" method="POST">
+
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="Customer Name" required>
+
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" name="Phone Number" required>
+
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="Email Address" required>
+
+        <label for="address">Pickup or Delivery Address *</label>
+        <textarea id="address" name="Address" rows="3" required></textarea>
+
+        <label for="quailType">Type of Live Quail *</label>
+        <select id="quailType" name="Quail Type" required>
+            <option value="">Select an option</option>
+            <option value="Coturnix – Adult">Coturnix – Adult</option>
+            <option value="Coturnix – Juvenile">Coturnix – Juvenile</option>
+            <option value="Coturnix – Chicks">Coturnix – Chicks</option>
+            <option value="Bobwhite – Adult">Bobwhite – Adult</option>
+            <option value="Bobwhite – Juvenile">Bobwhite – Juvenile</option>
+            <option value="Bobwhite – Chicks">Bobwhite – Chicks</option>
+        </select>
+
+        <label for="quantity">Quantity Interested In *</label>
+        <input type="number" id="quantity" name="Quantity" min="1" required>
+
+        <label for="notes">Additional Notes or Questions</label>
+        <textarea id="notes" name="Notes" rows="4"></textarea>
+
+        <button type="submit">Submit Interest Form</button>
+    </form>
+
+    <div class="footer">
+        Duck N' Cluck – Fennell Farm<br>
+        31505 Homer Lane Road, Shawnee, OK 74801<br>
+        (214) 808‑0618 • admin@duckncluck.com
+    </div>
+
+</div>
+</body>
+</html>
